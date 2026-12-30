@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the textbook below. For a computational result, also identify the example and the exact revision you used."
+type: software
+title: "Virtual Analog Audio Modeling — computational companion"
+authors:
+  - family-names: Gürcan
+    given-names: Melikhan
+url: "https://xmastering.com/textbook/virtual-analog-audio-modeling/"
+preferred-citation:
+  type: book
+  title: "Virtual Analog Audio Modeling"
+  authors:
+    - family-names: Gürcan
+      given-names: Melikhan
+  edition: "Web reading edition 1"
+  publisher:
+    name: dizzyaudio
+  year: 2026
+  month: 12
+  date-published: "2026-12-29"
+  url: "https://xmastering.com/textbook/virtual-analog-audio-modeling/"
