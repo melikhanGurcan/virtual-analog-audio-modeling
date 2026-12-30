@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="264" viewBox="0 0 800 264" role="img" aria-labelledby="title desc">
+  <title id="title">A 3 Hz change reveals a hidden harmonic</title>
+  <desc id="desc">Frequency positions at 48 kHz. At 1,000 Hz the input and the folded 47th harmonic coincide. At 997 Hz the fold lands at 1,141 Hz, 144 Hz above the input. The two rows do not encode amplitude.</desc>
+  <rect width="800" height="264" rx="14" fill="#15151a"/>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#eeeefa">
+    <circle cx="41" cy="32" r="6" fill="#a1f2d6"/>
+    <text x="57" y="38">Input</text>
+    <circle cx="152" cy="32" r="8" fill="none" stroke="#ffc082" stroke-width="2.5"/>
+    <text x="170" y="38">Folded 47th harmonic</text>
+    <text x="758" y="38" text-anchor="end" fill="#b0b2be">Sample rate 48 kHz</text>
+    <path d="M35 105 H765 M35 188 H765" stroke="#555665" stroke-width="1.5"/>
+    <path d="M82 62 V221 M206 62 V221 M330 62 V221 M454 62 V221 M578 62 V221 M702 62 V221" fill="none" stroke="#454651" stroke-dasharray="3 5"/>
+    <g font-size="16" text-anchor="middle" fill="#bbbcca">
+      <text x="82" y="243">960</text>
+      <text x="206" y="243">1,000</text>
+      <text x="330" y="243">1,040</text>
+      <text x="454" y="243">1,080</text>
+      <text x="578" y="243">1,120</text>
+      <text x="702" y="243">1,160</text>
+      <text x="758" y="243">Hz</text>
+    </g>
+    <circle cx="206" cy="105" r="6" fill="#a1f2d6"/>
+    <circle cx="206" cy="105" r="10.5" stroke="#ffc082" stroke-width="2.5" fill="none"/>
+    <text x="206" y="83" text-anchor="middle">1,000 Hz</text>
+    <text x="232" y="111" fill="#dddfec" stroke="#15151a" stroke-width="6" paint-order="stroke">Both at one frequency</text>
+    <circle cx="196.7" cy="188" r="7" fill="#a1f2d6"/>
+    <circle cx="643.1" cy="188" r="9" fill="#15151a" stroke="#ffc082" stroke-width="2.5"/>
+    <text x="196.7" y="165" text-anchor="middle" fill="#a1f2d6">997 Hz</text>
+    <text x="643.1" y="165" text-anchor="middle" fill="#ffc082">1,141 Hz</text>
+    <path d="M213 188 H627 M221 183 L213 188 L221 193 M619 183 L627 188 L619 193" stroke="#dedfe7" fill="none" stroke-width="1.5"/>
+    <rect x="373" y="172" width="94" height="32" fill="#15151a"/>
+    <text x="420" y="194" text-anchor="middle" font-weight="600">144 Hz</text>
+  </g>
+</svg>
